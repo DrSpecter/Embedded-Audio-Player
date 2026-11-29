@@ -1,4 +1,4 @@
-# SPECTER — Embedded Audio Player & PCB Integration
+# Embedded Audio Player & PCB Integration
 
 ## Overview
 
