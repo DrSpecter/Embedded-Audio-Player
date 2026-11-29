@@ -2,34 +2,39 @@
 
 ## Overview
 
-SPECTER is an embedded audio player project involving custom PCB hardware design, component integration, PCB fabrication data preparation, and embedded audio playback functionality.
+SPECTER is an embedded audio player project centered around PCB design, hardware integration, fabrication preparation, and an embedded audio playback system.
 
-The hardware design and PCB work are my contribution to this project. The firmware is derived from the Soundpod / Neutrino-1 project and is not claimed as original software.
+The project integrates an audio playback module, OLED display, push-button interface, and supporting hardware into a compact embedded system.
 
-## Hardware & System Components
+My contribution focuses on PCB and hardware design, hardware integration, fabrication documentation, and project documentation. The firmware is derived from the Soundpod / Neutrino-1 project and is not claimed as original software.
+
+## Hardware System
 
 - DFPlayer Mini audio playback module
 - SH1106 OLED display (128 × 64)
 - Three-button user interface
-- EEPROM-based configuration persistence
-- Audio control and file navigation
-- Custom PCB fabrication outputs
+- Audio playback and file navigation
+- Volume and equalizer control
+- EEPROM-based configuration storage
+- Custom PCB design and fabrication preparation
 
-## PCB & Manufacturing
+## PCB Fabrication
 
-The repository contains PCB manufacturing outputs, including:
+The repository includes PCB manufacturing outputs:
 
-- Gerber copper layers
-- Solder mask layers
-- Silkscreen layers
+- Top and bottom copper layers
+- Top and bottom solder mask layers
+- Top and bottom silkscreen layers
+- Top and bottom paste mask layers
 - Board outline
 - Drill files
 - Drill drawing
-- Manufacturing-related testing data
+- Manufacturing documentation
+- Flying probe testing data
 
-The original editable schematic and PCB layout source are not currently included.
+Editable schematic and PCB layout source files are not currently included.
 
-## Embedded Functionality
+## Firmware Functionality
 
 The inherited firmware includes:
 
@@ -38,48 +43,43 @@ The inherited firmware includes:
 - Equalizer selection
 - File navigation
 - Shuffle functionality
-- OLED user interface
-- Button-based control
+- OLED interface
+- Button-based controls
 - EEPROM configuration storage
-
-Firmware attribution and licensing must be respected.
-
-## Project Evidence
-
-The Media directory contains photographs, a screenshot, and a project demonstration video.
-
-## Documentation
-
-Component documentation and supporting files are located in the Documentation directory.
-
-## Firmware Attribution
-
-The firmware is derived from the Soundpod / Neutrino-1 project.
-
-The inherited software is not presented as original work. Original software authorship and licensing terms must be respected.
 
 ## My Contribution
 
 - PCB design and hardware integration
 - PCB fabrication data preparation
 - Hardware component integration
-- Project documentation and hardware evidence collection
+- Project documentation
+- Collection and organization of hardware evidence
 
-Specific design details and hardware validation results will be documented as they are verified.
+## Project Evidence
+
+The `Media/` directory contains project photographs and a demonstration video.
 
 ## Limitations
 
-- Editable PCB schematic and layout files are currently unavailable in this repository.
-- Battery monitoring functionality is not validated.
-- Hardware validation results are not yet documented.
-- Firmware functionality is inherited and requires appropriate attribution.
+- Editable schematic and PCB layout source files are not included.
+- Battery monitoring functionality has not been validated.
+- Detailed hardware validation results are not yet documented.
+- Firmware is inherited and is not presented as original software.
 
 ## Repository Structure
 
 ```text
 SPECTER_Embedded_Audio_Player/
-├── Documentation/
-├── Firmware_Attribution/
 ├── Media/
+│   ├── Project photographs
+│   └── Demonstration video
 ├── PCB_Fabrication/
+│   ├── Gerber files
+│   ├── Drill files
+│   ├── Board outline
+│   └── Manufacturing data
 └── README.md
+Firmware Attribution
+The firmware is derived from the Soundpod / Neutrino-1 project.
+
+This repository documents my hardware and PCB-related contribution. Original firmware authorship and applicable licensing terms are respected.
